@@ -1,0 +1,4 @@
+interpret==0.7.2
+# RAGLens uses EleutherAI's sparsify + SAE hub assets
+sparsify
+huggingface_hub
